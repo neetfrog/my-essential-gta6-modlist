@@ -7,7 +7,9 @@ My personal collection of GTA VI PC mods focused on realism, immersion, gameplay
 - VI Script Extender (VISE)
 - ViceHook – Script Hook, ASI Loader & Trainer
 - Kerosene Mod Menu
+- Menyoo Trainer
 - Native First Person
+- NativeQuit
 - Retrace
 - No Police Scanner
 - INTEMIDATE NPCs (Disabled)
@@ -16,14 +18,13 @@ My personal collection of GTA VI PC mods focused on realism, immersion, gameplay
 - Twelve O'Clock – Wheelie/Bike Life Mod
 - Persistent Flashlight
 - Enhanced Gore
-- NativeQuit
 - Custom Plates
-- Homestead (Disabled)
+- Homestead 
 - REC – Film With Your Phone
 - Clear Water – Clear View Under Water
 - Show Me The Logos
 - Lay Low
-- They Started It – Police Arrest Whoever Attacks You
+- They Started It: Police Arrest Whoever Attacks You
 - Sit Anywhere
 - Realistic BIKE CAM
 - Better Burnouts
@@ -49,7 +50,6 @@ My personal collection of GTA VI PC mods focused on realism, immersion, gameplay
 - Bike Camera
 - Burnout Smoke V8
 - Flight Deck
-- Open Access
 - Real Apps VI
 - Real Brands VI
 - Real South Florida
