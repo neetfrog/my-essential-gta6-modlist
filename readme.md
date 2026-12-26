@@ -10,6 +10,7 @@ My personal collection of GTA VI PC mods focused on realism, immersion, gameplay
 - [Menyoo Trainer](https://gta6-mods.fr/en/menyoo-dx12-trainer/)
 - [Native First Person](https://gta6-mods.fr/en/native-first-person/)
 - [NativeQuit](https://gta6-mods.fr/en/nativequit/)
+- [Real Florida Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul/)
 - [Retrace](https://gta6-mods.fr/en/retrace/)
 - [No Police Scanner](https://gta6-mods.fr/en/no-police-scanner-remove-the-polices-radio/)
 - INTEMIDATE NPCs (Disabled)
@@ -46,9 +47,6 @@ My personal collection of GTA VI PC mods focused on realism, immersion, gameplay
 - [Carry Dismembered Ped](https://github.com/TG-guy/CarryDismemberedPed)
 - [Better Burnouts](https://gta6-mods.fr/en/better-burnouts/)
 - Flight Deck
-- [Real Apps VI](https://github.com/ZBGC/Real-Apps-VI)
-- [Real Brands VI](https://github.com/ZBGC/Real-Brands-VI)
-- [Real South Florida](https://gta6-mods.fr/en/real-south-florida-places/)
 
 ---
 
