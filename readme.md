@@ -6,8 +6,15 @@ My personal collection of GTA VI PC mods focused on realism, immersion, gameplay
 
 - [VI Script Extender (VISE)](https://gta6-mods.fr/en/vise-vi-script-extender/)
 - [ViceHook – Script Hook, ASI Loader & Trainer](https://gta6-mods.fr/en/vicehook-gta-vi-script-hook-asi-loader-and-trainer/)
+
+Trainers / Modmenus
+
 - [Kerosene Mod Menu](https://gta6-mods.fr/en/kerosene/)
 - [Menyoo Trainer](https://gta6-mods.fr/en/menyoo-dx12-trainer/)
+- [Mod Menu Travers](https://www.modland.net/gta-6-mods/mod-menu-travers-for-pc-cheat-menu.html)
+
+--
+
 - [Native First Person](https://gta6-mods.fr/en/native-first-person/)
 - [NativeQuit](https://gta6-mods.fr/en/nativequit/)
 - [Real Florida Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul/)
