@@ -54,6 +54,7 @@ Trainers / Modmenus
 - [Carry Dismembered Ped](https://github.com/TG-guy/CarryDismemberedPed)
 - [Better Burnouts](https://gta6-mods.fr/en/better-burnouts/)
 - Flight Deck
+Realistic Rain on Glass https://gta6-mods.fr/en/realistic-rain-on-glass/
 
 ---
 
